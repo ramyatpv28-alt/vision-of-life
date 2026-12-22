@@ -25,7 +25,7 @@
   [Data Analyst] | [leadership] | Lifelong Learner
 </h3>
 
-<!-- ⌨️ ANIMATED TYPING TEXT -->
+<!-- ANIMATED TYPING TEXT -->
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile+%F0%9F%8C%B8;Passionate+about+Technology+%F0%9F%92%BB;Learning+Something+New+Every+Day+%F0%9F%93%9A;Turning+Ideas+Into+Reality+%E2%9C%A8;Building+My+Future+One+Commit+At+A+Time+%F0%9F%92%97" alt="Animated typing SVG"/>
@@ -150,7 +150,7 @@
 <h2 align="center">My Contribution Journey</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/[YOUR_USERNAME]/[YOUR_USERNAME]/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" width="100%"/>
+  <img src="https://raw.githubusercontent.com/[ramyatpv28-alt]/[ramyatpv28-alt]/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" width="100%"/>
 </p>
 
 <!--
