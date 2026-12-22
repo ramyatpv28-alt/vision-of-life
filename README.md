@@ -7,7 +7,7 @@
 ╚══════════════════════════════════════════════════════════════╝
 -->
 
-<!-- 🌸 RESPONSIVE LIGHT / DARK BANNER -->
+<!--RESPONSIVE LIGHT / DARK BANNER -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
@@ -16,13 +16,13 @@
   </picture>
 </p>
 
-<!-- 🌷 MAIN INTRODUCTION -->
+<!-- MAIN INTRODUCTION -->
 <h1 align="center">
-  Hey there, I'm <span style="color:#EF93C4;">[YOUR_NAME]</span> 👋
+  Hey there, I'm <span style="color:#EF93C4;">[Ramyaperumal]</span>
 </h1>
 
 <h3 align="center">
-  ✨ [YOUR_PROFESSION] | [YOUR_INTEREST] | Lifelong Learner ✨
+  [Data Analyst] | [leadership] | Lifelong Learner
 </h3>
 
 <!-- ⌨️ ANIMATED TYPING TEXT -->
@@ -32,7 +32,7 @@
   </a>
 </p>
 
-<!-- 💗 SOCIAL PROOF BADGES -->
+<!-- SOCIAL PROOF BADGES -->
 <p align="center">
   <img src="https://img.shields.io/github/followers/[YOUR_USERNAME]?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1A1B27" alt="GitHub Followers"/>
   <img src="https://img.shields.io/github/stars/[YOUR_USERNAME]?label=Stars&style=for-the-badge&color=F8BBD0&labelColor=1A1B27" alt="GitHub Stars"/>
@@ -41,25 +41,25 @@
 
 ---
 
-<!-- 🌸 ABOUT ME -->
-<h2 align="center">🌷 About Me</h2>
+<!--ABOUT ME -->
+<h2 align="center">About Me</h2>
 
 <table align="center" border="0" cellpadding="12" cellspacing="0" width="100%">
 <tr>
 <td width="65%" valign="middle">
 
-### 💗 Hello, I'm [YOUR_NAME]!
+### Hello, I'm [Ramyaperumal]!
 
-- 🎓 I'm currently studying **[YOUR_DEGREE / COURSE]**.
-- 💻 Passionate about **[YOUR_TECH_INTERESTS]**.
-- 📊 Interested in **[YOUR_FIELD / CAREER_GOAL]**.
-- 🌱 Currently learning **[CURRENTLY_LEARNING]**.
-- 🔭 Working on **[CURRENT_PROJECT]**.
-- 🎯 My goal is to become a **[YOUR_CAREER_GOAL]**.
+- 🎓 I'm currently studying **[B.sc/ Computer science with data science]**.
+- 💻 Passionate about **[Python,Java,Web development]**.
+- 📊 Interested in **[IT field /place to reupdated company]**.
+- 🌱 Currently learning **[Front-end Development]**.
+- 🔭 Working on **[house price prediction using ML in Python]**.
+- 🎯 My goal is to become a **[Data Analyst]**.
 - 💡 I love exploring new technologies and creative ideas.
 - ✨ Believe in continuous learning and personal growth.
 
-### 🌸 My Philosophy
+### My Philosophy
 
 > "Dream big, stay curious, work consistently, and let your journey speak for itself."
 
@@ -71,7 +71,7 @@
 
 <br/><br/>
 
-**[YOUR_NAME]**
+**[Ramyaperumal]**
 
 <sub>Creating • Learning • Growing</sub>
 
@@ -81,8 +81,8 @@
 
 ---
 
-<!-- 💻 TECH STACK -->
-<h2 align="center">💻 Tech Stack & Tools</h2>
+<!--TECH STACK -->
+<h2 align="center">Tech Stack & Tools</h2>
 
 <p align="center">
   <b>Languages</b>
@@ -118,36 +118,36 @@
 
 ---
 
-<!-- 📊 GITHUB STATISTICS -->
-<h2 align="center">📊 GitHub Statistics</h2>
+<!--GITHUB STATISTICS -->
+<h2 align="center">GitHub Statistics</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=1A1B27&rank_icon=github" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=1A1B27" alt="Top Languages"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=[ramyatpv28-alt]&show_icons=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=1A1B27&rank_icon=github" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[ramyatpv28-alt]&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=1A1B27" alt="Top Languages"/>
 </p>
 
 ---
 
-<!-- 🔥 CONTRIBUTION STREAK -->
-<h2 align="center">🔥 GitHub Contribution Streak</h2>
+<!--CONTRIBUTION STREAK -->
+<h2 align="center">GitHub Contribution Streak</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=dark&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=F8BBD0&currStreakNum=FF69B4&sideNums=EF93C4&dates=FFFFFF&background=1A1B27" width="80%" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=[ramyatpv28-alt]&theme=dark&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=F8BBD0&currStreakNum=FF69B4&sideNums=EF93C4&dates=FFFFFF&background=1A1B27" width="80%" alt="GitHub Streak"/>
 </p>
 
 ---
 
-<!-- 🌸 ACTIVITY GRAPH -->
-<h2 align="center">🌸 Contribution Activity</h2>
+<!--ACTIVITY GRAPH -->
+<h2 align="center">Contribution Activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=1A1B27&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20GitHub%20Activity" width="100%" alt="GitHub Activity Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=[ramyatpv28-alt]&bg_color=1A1B27&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20GitHub%20Activity" width="100%" alt="GitHub Activity Graph"/>
 </p>
 
 ---
 
-<!-- 🐍 CONTRIBUTION SNAKE -->
-<h2 align="center">🐍 My Contribution Journey</h2>
+<!--CONTRIBUTION SNAKE -->
+<h2 align="center">My Contribution Journey</h2>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/[YOUR_USERNAME]/[YOUR_USERNAME]/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" width="100%"/>
@@ -202,29 +202,29 @@ The output branch is generated automatically.
 
 ---
 
-<!-- 🚀 FEATURED PROJECTS -->
-<h2 align="center">🚀 Featured Projects</h2>
+<!-- FEATURED PROJECTS -->
+<h2 align="center">Featured Projects</h2>
 
 <table align="center" width="100%">
 <tr>
 <td width="50%" align="center">
 
-### 🌷 [PROJECT_NAME_1]
+### [Responsive-Web-design]
 
 [PROJECT_DESCRIPTION_1]
 
-<a href="https://github.com/[YOUR_USERNAME]/[REPOSITORY_1]">
+<a href="https://github.com/[ramyatpv28-alt]/[]">
 <img src="https://img.shields.io/badge/View_Project-FF69B4?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
 <td width="50%" align="center">
 
-### 💗 [PROJECT_NAME_2]
+### [Rock-Paper-Scissors]
 
 [PROJECT_DESCRIPTION_2]
 
-<a href="https://github.com/[YOUR_USERNAME]/[REPOSITORY_2]">
+<a href="https://github.com/[ramyatpv28-alt]/[REPOSITORY_2]">
 <img src="https://img.shields.io/badge/View_Project-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -234,11 +234,11 @@ The output branch is generated automatically.
 
 ---
 
-<!-- 💌 CONNECT WITH ME -->
-<h2 align="center">💌 Let's Connect & Collaborate</h2>
+<!--CONNECT WITH ME -->
+<h2 align="center">Let's Connect & Collaborate</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/[YOUR_LINKEDIN_USERNAME]/">
+  <a href="https://www.linkedin.com/in/[https://www.linkedin.com/in/ramya-perumal-7185783b1?utm_source=share_via&utm_content=profile&utm_medium=member_android]/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   &nbsp;
@@ -246,29 +246,24 @@ The output branch is generated automatically.
     <img src="https://img.shields.io/badge/X-Follow-EF93C4?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
   </a>
   &nbsp;
-  <a href="https://www.instagram.com/[YOUR_INSTAGRAM_USERNAME]/">
+  <a href="https://www.instagram.com/[_.ramyaperumal._]/">
     <img src="https://img.shields.io/badge/Instagram-Follow-F8BBD0?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </p>
-
-<p align="center">
-  <a href="https://www.tiktok.com/@[YOUR_TIKTOK_USERNAME]">
-    <img src="https://img.shields.io/badge/TikTok-Follow-FF69B4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-  </a>
-  &nbsp;
-  <a href="https://www.youtube.com/@[YOUR_YOUTUBE_USERNAME]">
+  
+  <a href="https://www.youtube.com/@[Ramyakaviya-i1e]">
     <img src="https://img.shields.io/badge/YouTube-Subscribe-EF93C4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
   </a>
   &nbsp;
-  <a href="mailto:[YOUR_EMAIL]">
+  <a href="mailto:[ramyatpv28@gmail.com]">
     <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
 ---
 
-<!-- 🌷 RANDOM DEV QUOTE -->
-<h2 align="center">✨ A Little Inspiration</h2>
+<!--RANDOM DEV QUOTE -->
+<h2 align="center"> A Little Inspiration</h2>
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote"/>
@@ -276,20 +271,20 @@ The output branch is generated automatically.
 
 ---
 
-<!-- 💗 VISITOR MESSAGE -->
+<!--VISITOR MESSAGE -->
 <h3 align="center">
-  💗 Thank you for visiting my GitHub profile! 💗
+Thank you for visiting my GitHub profile!
 </h3>
 
 <p align="center">
   <i>Keep learning. Keep creating. Keep growing.</i>
 </p>
 
-<!-- 🌸 PINK CAPSULE RENDER FOOTER -->
+<!-- PINK CAPSULE RENDER FOOTER -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=140&section=footer&animation=twinkling" width="100%" alt="Pink waving footer"/>
 </p>
 
 <p align="center">
-  <sub>Made with 💗 by [YOUR_NAME] | © [YEAR]</sub>
+  <sub>Made with by [Ramyaperumal] | © [2027]</sub>
 </p>
