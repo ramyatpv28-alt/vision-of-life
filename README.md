@@ -213,7 +213,8 @@ The output branch is generated automatically.
 
 [PROJECT_DESCRIPTION_1]
 
-<a href="https://github.com/[ramyatpv28-alt]/[]">
+<a href="https://github.com/[ramyatpv28-alt]/[https://ramyatpv28-alt.github.io/rock-paper-scissors/
+]">
 <img src="https://img.shields.io/badge/View_Project-FF69B4?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
